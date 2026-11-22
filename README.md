@@ -11,11 +11,11 @@ actionable **conflict** with ranked backups and a before/after preview.
 **Stack:** FastAPI, SQLAlchemy 2, Pydantic v2, OR-Tools CP-SAT, pytest, React + TypeScript + Vite, Tailwind, TanStack Query.
 One deployable: FastAPI serves the built frontend. SQLite locally, PostgreSQL in production.
 
-## Contents
+## Demo Video
 
-[Highlights](#highlights) · [Screenshots](#screenshots) · [Quick start](#quick-start) · [Try the centerpiece](#try-the-centerpiece-in-60-seconds) · [Tests](#run-tests) ·
-[Architecture](#architecture) · [Sample data](#sample-data) · [API](#api) · [Configuration](#environment-variables) · [Deploy](#deploy-render-or-railway-managed-postgres) ·
-[Assumptions](#assumptions) · [Design decisions](#design-decisions-how-i-think) · [More docs](#more-docs)
+
+https://github.com/user-attachments/assets/d3914639-fc22-4dcf-a05c-8903d1b22f24
+
 
 ## Highlights
 
