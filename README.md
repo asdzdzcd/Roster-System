@@ -30,15 +30,6 @@ https://github.com/user-attachments/assets/d3914639-fc22-4dcf-a05c-8903d1b22f24
 
 Five screens: **Dashboard**, **Configuration**, **Generate Roster**, **Roster** (primary), **Conflict Centre**.
 
-## Screenshots
-
-| Dashboard | Roster (company view) |
-|---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Roster grid](docs/screenshots/roster.png) |
-
-| Adding leave shows the impact | Ranked backups with a before/after preview |
-|---|---|
-| ![Leave impact](docs/screenshots/leave-impact.png) | ![Reassign preview](docs/screenshots/reassign-preview.png) |
 
 ## Quick start
 
