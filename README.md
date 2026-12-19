@@ -1,5 +1,7 @@
 # Smart Roster Management System
 
+[![CI](https://github.com/asdzdzcd/Roster-System/actions/workflows/ci.yml/badge.svg)](https://github.com/asdzdzcd/Roster-System/actions/workflows/ci.yml)
+
 > Generate a monthly roster, validate it independently, and fix every coverage gap in one click.
 
 A roster tool for an operations team that runs support processes (CS, ACC, NDR, Retention) for D2C brands.
@@ -186,6 +188,6 @@ Those were cut deliberately to keep the scheduling core small and explainable.
 
 ## More docs
 
-* [`docs/APPROACH_NOTE.md`](docs/APPROACH_NOTE.md), [`docs/ASSUMPTIONS.md`](docs/ASSUMPTIONS.md): the submission notes.
+* [`docs/APPROACH_NOTE.md`](docs/APPROACH_NOTE.md), [`docs/ASSUMPTIONS.md`](docs/ASSUMPTIONS.md): design notes.
 * [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md): a short walkthrough script for the demo.
 * Interactive API docs at `/docs` when the server is running.
